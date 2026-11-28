@@ -1,6 +1,6 @@
 # Só ida São Paulo → Florianópolis — avião e ônibus, 21 a 26/12/2026
 
-Coleta: 28/11/2026, 16:17:37 (horário de Brasília) · Avião: Google Voos, voo direto, tarifa econômica básica (sem bagagem despachada). Ônibus: Buser (Tietê/Barra Funda → Rodoviária de Florianópolis). 1 adulto.
+Coleta: 28/11/2026, 16:20:01 (horário de Brasília) · Avião: Google Voos, voo direto, tarifa econômica básica (sem bagagem despachada). Ônibus: Buser (Tietê/Barra Funda → Rodoviária de Florianópolis). 1 adulto.
 
 ## Menor preço por dia
 
@@ -10,7 +10,7 @@ Coleta: 28/11/2026, 16:17:37 (horário de Brasília) · Avião: Google Voos, voo
 | ter 22/12 | R$ 561 (17:55) | R$ 824 (06:40, 08:35, 14:30, 17:45) | — |
 | qua 23/12 | R$ 561 (06:35) | R$ 824 (17:45) | — |
 | qui 24/12 | R$ 561 (17:55) | R$ 824 (06:40, 08:35, 11:40, 14:30) | — |
-| sex 25/12 | R$ 1.984 (22:25) | R$ 1.376 (19:40) | R$ 353,73 (21:00) |
+| sex 25/12 | R$ 1.984 (22:25) | R$ 1.376 (19:40) | R$ 353,73 (22:15) |
 | sáb 26/12 | R$ 1.435 (16:20) | R$ 1.376 (17:35) | R$ 353,73 (09:20) |
 
 ## Avião — mais baratos no geral
@@ -47,9 +47,9 @@ Coleta: 28/11/2026, 16:17:37 (horário de Brasília) · Avião: Google Voos, voo
 
 | Preço | Data | Saída → chegada | Embarque | Classe | Duração |
 |---|---|---|---|---|---|
-| **R$ 353,73** | sex 25/12 | 21:00 → 08:40 (26/12) | Terminal Rodoviário do Tietê | Semi-leito | 11h40min |
 | **R$ 353,73** | sex 25/12 | 22:15 → 10:10 (26/12) | Terminal Rodoviário do Tietê | Semi-leito | 11h55min |
 | **R$ 353,73** | sáb 26/12 | 09:20 → 22:00 (26/12) | Terminal Rodoviário do Tietê | Semi-leito | 12h40min |
+| **R$ 367,15** | sex 25/12 | 21:00 → 08:40 (26/12) | Terminal Rodoviário do Tietê | Semi-leito | 11h40min |
 | **R$ 441,59** | sex 25/12 | 22:15 → 10:10 (26/12) | Terminal Rodoviário do Tietê | Leito | 11h55min |
 | **R$ 457,98** | sex 25/12 | 22:30 → 11:40 (26/12) | Terminal Rodoviário Barra Funda | Leito, 1 Escala | 13h10min |
 
