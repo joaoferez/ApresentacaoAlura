@@ -1,12 +1,12 @@
 # Só ida São Paulo → Florianópolis — avião e ônibus, 21 a 26/12/2026
 
-Coleta: 29/11/2026, 18:04:59 (horário de Brasília) · Avião: Google Voos, voo direto, tarifa econômica básica (sem bagagem despachada). Ônibus: Buser (Tietê/Barra Funda → Rodoviária de Florianópolis). 1 adulto.
+Coleta: 29/11/2026, 18:25:50 (horário de Brasília) · Avião: Google Voos, voo direto, tarifa econômica básica (sem bagagem despachada). Ônibus: Buser (Tietê/Barra Funda → Rodoviária de Florianópolis). 1 adulto.
 
 ## Menor preço por dia
 
 | Data | Avião GRU | Avião CGH | Ônibus |
 |---|---|---|---|
-| seg 21/12 | R$ 697 (16:40, 16:55, 22:00) | R$ 824 (08:35, 14:30) | — |
+| seg 21/12 | R$ 697 (16:40, 22:00) | R$ 824 (08:35, 14:30) | — |
 | ter 22/12 | R$ 697 (09:05, 09:15, 17:55) | R$ 824 (08:35, 14:30, 17:45) | — |
 | qua 23/12 | R$ 697 (02:55, 09:05) | R$ 824 (17:45) | — |
 | qui 24/12 | R$ 561 (17:55) | R$ 824 (06:40, 08:35, 11:40, 14:30) | — |
@@ -19,13 +19,13 @@ Coleta: 29/11/2026, 18:04:59 (horário de Brasília) · Avião: Google Voos, voo
 |---|---|---|---|---|
 | **R$ 561** | qui 24/12 | 17:55 → 19:15 | GRU→FLN | LATAM |
 | **R$ 697** | seg 21/12 | 16:40 → 17:55 | GRU→FLN | LATAM |
-| **R$ 697** | seg 21/12 | 16:55 → 18:10 | GRU→FLN | Gol |
 | **R$ 697** | seg 21/12 | 22:00 → 23:20 | GRU→FLN | Gol |
 | **R$ 697** | ter 22/12 | 09:05 → 10:25 | GRU→FLN | Gol |
 | **R$ 697** | ter 22/12 | 09:15 → 10:30 | GRU→FLN | LATAM |
 | **R$ 697** | ter 22/12 | 17:55 → 19:15 | GRU→FLN | LATAM |
 | **R$ 697** | qua 23/12 | 02:55 → 04:10 | GRU→FLN | Gol |
 | **R$ 697** | qua 23/12 | 09:05 → 10:25 | GRU→FLN | Gol |
+| **R$ 697** | qui 24/12 | 16:40 → 17:55 | GRU→FLN | LATAM |
 | **R$ 697** | qui 24/12 | 16:55 → 18:10 | GRU→FLN | Gol |
 
 ## Avião — mais baratos em horário bom (saída entre 07h e 21h)
@@ -34,11 +34,11 @@ Coleta: 29/11/2026, 18:04:59 (horário de Brasília) · Avião: Google Voos, voo
 |---|---|---|---|---|
 | **R$ 561** | qui 24/12 | 17:55 → 19:15 | GRU→FLN | LATAM |
 | **R$ 697** | seg 21/12 | 16:40 → 17:55 | GRU→FLN | LATAM |
-| **R$ 697** | seg 21/12 | 16:55 → 18:10 | GRU→FLN | Gol |
 | **R$ 697** | ter 22/12 | 09:05 → 10:25 | GRU→FLN | Gol |
 | **R$ 697** | ter 22/12 | 09:15 → 10:30 | GRU→FLN | LATAM |
 | **R$ 697** | ter 22/12 | 17:55 → 19:15 | GRU→FLN | LATAM |
 | **R$ 697** | qua 23/12 | 09:05 → 10:25 | GRU→FLN | Gol |
+| **R$ 697** | qui 24/12 | 16:40 → 17:55 | GRU→FLN | LATAM |
 | **R$ 697** | qui 24/12 | 16:55 → 18:10 | GRU→FLN | Gol |
 | **R$ 741** | seg 21/12 | 13:40 → 14:55 | GRU→FLN | LATAM |
 | **R$ 741** | qua 23/12 | 09:15 → 10:30 | GRU→FLN | LATAM |
