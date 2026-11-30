@@ -1,47 +1,47 @@
 # Só ida São Paulo → Florianópolis — avião e ônibus, 21 a 26/12/2026
 
-Coleta: 30/11/2026, 00:52:12 (horário de Brasília) · Avião: Google Voos, voo direto, tarifa econômica básica (sem bagagem despachada). Ônibus: Buser (Tietê/Barra Funda → Rodoviária de Florianópolis). 1 adulto.
+Coleta: 30/11/2026, 01:21:58 (horário de Brasília) · Avião: Google Voos, voo direto, tarifa econômica básica (sem bagagem despachada). Ônibus: Buser (Tietê/Barra Funda → Rodoviária de Florianópolis). 1 adulto.
 
 ## Menor preço por dia
 
 | Data | Avião GRU | Avião CGH | Ônibus |
 |---|---|---|---|
 | seg 21/12 | sem dados | R$ 849 (08:35) | — |
-| ter 22/12 | R$ 697 (09:05) | R$ 824 (14:30) | — |
+| ter 22/12 | sem dados | R$ 824 (14:30) | — |
 | qua 23/12 | sem dados | R$ 836 (17:45) | — |
-| qui 24/12 | R$ 561 (17:55) | R$ 824 (14:30) | — |
-| sex 25/12 | R$ 1.984 (22:25) | R$ 1.376 (19:40) | R$ 367,15 (21:00) |
+| qui 24/12 | sem dados | R$ 824 (14:30) | — |
+| sex 25/12 | sem dados | R$ 1.376 (19:40) | R$ 367,15 (21:00) |
 | sáb 26/12 | R$ 1.670 (13:40) | R$ 1.608 (06:45, 08:35, 11:15) | R$ 367,15 (09:20) |
 
 ## Avião — mais baratos no geral
 
 | Preço | Data | Horário | Aeroporto | Companhia |
 |---|---|---|---|---|
-| **R$ 561** | qui 24/12 | 17:55 → 19:15 | GRU→FLN | LATAM |
-| **R$ 697** | ter 22/12 | 09:05 → 10:25 | GRU→FLN | Gol |
-| **R$ 697** | qui 24/12 | 09:05 → 10:25 | GRU→FLN | Gol |
-| **R$ 697** | qui 24/12 | 16:55 → 18:10 | GRU→FLN | Gol |
-| **R$ 741** | ter 22/12 | 09:15 → 10:30 | GRU→FLN | LATAM |
-| **R$ 741** | ter 22/12 | 17:55 → 19:15 | GRU→FLN | LATAM |
-| **R$ 772** | qui 24/12 | 16:40 → 17:55 | GRU→FLN | LATAM |
-| **R$ 772** | qui 24/12 | 22:25 → 23:40 | GRU→FLN | LATAM |
 | **R$ 824** | ter 22/12 | 14:30 → 15:40 | CGH→FLN | LATAM |
 | **R$ 824** | qui 24/12 | 14:30 → 15:40 | CGH→FLN | LATAM |
+| **R$ 835** | ter 22/12 | 17:45 → 18:50 | CGH→FLN | LATAM |
+| **R$ 836** | qua 23/12 | 17:45 → 18:50 | CGH→FLN | LATAM |
+| **R$ 837** | qui 24/12 | 11:40 → 12:50 | CGH→FLN | LATAM |
+| **R$ 840** | ter 22/12 | 08:35 → 09:40 | CGH→FLN | LATAM |
+| **R$ 841** | ter 22/12 | 06:40 → 07:50 | CGH→FLN | LATAM |
+| **R$ 843** | qui 24/12 | 06:40 → 07:50 | CGH→FLN | LATAM |
+| **R$ 849** | seg 21/12 | 08:35 → 09:40 | CGH→FLN | LATAM |
+| **R$ 854** | seg 21/12 | 14:30 → 15:40 | CGH→FLN | LATAM |
 
 ## Avião — mais baratos em horário bom (saída entre 07h e 21h)
 
 | Preço | Data | Horário | Aeroporto | Companhia |
 |---|---|---|---|---|
-| **R$ 561** | qui 24/12 | 17:55 → 19:15 | GRU→FLN | LATAM |
-| **R$ 697** | ter 22/12 | 09:05 → 10:25 | GRU→FLN | Gol |
-| **R$ 697** | qui 24/12 | 09:05 → 10:25 | GRU→FLN | Gol |
-| **R$ 697** | qui 24/12 | 16:55 → 18:10 | GRU→FLN | Gol |
-| **R$ 741** | ter 22/12 | 09:15 → 10:30 | GRU→FLN | LATAM |
-| **R$ 741** | ter 22/12 | 17:55 → 19:15 | GRU→FLN | LATAM |
-| **R$ 772** | qui 24/12 | 16:40 → 17:55 | GRU→FLN | LATAM |
 | **R$ 824** | ter 22/12 | 14:30 → 15:40 | CGH→FLN | LATAM |
 | **R$ 824** | qui 24/12 | 14:30 → 15:40 | CGH→FLN | LATAM |
 | **R$ 835** | ter 22/12 | 17:45 → 18:50 | CGH→FLN | LATAM |
+| **R$ 836** | qua 23/12 | 17:45 → 18:50 | CGH→FLN | LATAM |
+| **R$ 837** | qui 24/12 | 11:40 → 12:50 | CGH→FLN | LATAM |
+| **R$ 840** | ter 22/12 | 08:35 → 09:40 | CGH→FLN | LATAM |
+| **R$ 849** | seg 21/12 | 08:35 → 09:40 | CGH→FLN | LATAM |
+| **R$ 854** | seg 21/12 | 14:30 → 15:40 | CGH→FLN | LATAM |
+| **R$ 854** | seg 21/12 | 19:00 → 20:05 | CGH→FLN | LATAM |
+| **R$ 854** | qui 24/12 | 08:35 → 09:40 | CGH→FLN | LATAM |
 
 ## Ônibus (Buser) — saída 25/12 à noite (18h+) ou 26/12 de manhã (até 12h)
 
@@ -58,10 +58,10 @@ Coleta: 30/11/2026, 00:52:12 (horário de Brasília) · Avião: Google Voos, voo
 | Trecho | Data | Agora | Antes |
 |---|---|---|---|
 | GRU→FLN | seg 21/12 | sem dados |  |
-| GRU→FLN | ter 22/12 | R$ 697 | = |
+| GRU→FLN | ter 22/12 | sem dados |  |
 | GRU→FLN | qua 23/12 | sem dados |  |
-| GRU→FLN | qui 24/12 | R$ 561 | = |
-| GRU→FLN | sex 25/12 | R$ 1.984 | = |
+| GRU→FLN | qui 24/12 | sem dados |  |
+| GRU→FLN | sex 25/12 | sem dados |  |
 | GRU→FLN | sáb 26/12 | R$ 1.670 | = |
 | CGH→FLN | seg 21/12 | R$ 849 | = |
 | CGH→FLN | ter 22/12 | R$ 824 | = |
