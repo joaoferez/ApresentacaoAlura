@@ -1,6 +1,6 @@
 # Só ida São Paulo → Florianópolis — avião e ônibus, 21 a 26/12/2026
 
-Coleta: 30/11/2026, 04:49:05 (horário de Brasília) · Avião: Google Voos, voo direto, tarifa econômica básica (sem bagagem despachada). Ônibus: Buser (Tietê/Barra Funda → Rodoviária de Florianópolis). 1 adulto.
+Coleta: 30/11/2026, 04:55:25 (horário de Brasília) · Avião: Google Voos, voo direto, tarifa econômica básica (sem bagagem despachada). Ônibus: Buser (Tietê/Barra Funda → Rodoviária de Florianópolis). 1 adulto.
 
 ## Menor preço por dia
 
@@ -10,7 +10,7 @@ Coleta: 30/11/2026, 04:49:05 (horário de Brasília) · Avião: Google Voos, voo
 | ter 22/12 | R$ 697 (09:05) | R$ 824 (14:30) | — |
 | qua 23/12 | R$ 697 (02:55, 09:05) | R$ 836 (17:45) | — |
 | qui 24/12 | R$ 561 (17:55) | R$ 824 (14:30) | — |
-| sex 25/12 | R$ 1.984 (22:25) | R$ 1.376 (19:40) | R$ 367,15 (21:00) |
+| sex 25/12 | sem dados | R$ 1.376 (19:40) | R$ 367,15 (21:00) |
 | sáb 26/12 | R$ 1.670 (13:40) | R$ 1.608 (06:45, 08:35, 11:15) | R$ 367,15 (09:20) |
 
 ## Avião — mais baratos no geral
@@ -61,7 +61,7 @@ Coleta: 30/11/2026, 04:49:05 (horário de Brasília) · Avião: Google Voos, voo
 | GRU→FLN | ter 22/12 | R$ 697 | = |
 | GRU→FLN | qua 23/12 | R$ 697 | = |
 | GRU→FLN | qui 24/12 | R$ 561 | = |
-| GRU→FLN | sex 25/12 | R$ 1.984 | = |
+| GRU→FLN | sex 25/12 | sem dados |  |
 | GRU→FLN | sáb 26/12 | R$ 1.670 | = |
 | CGH→FLN | seg 21/12 | R$ 849 | = |
 | CGH→FLN | ter 22/12 | R$ 824 | = |
