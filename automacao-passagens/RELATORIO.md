@@ -1,6 +1,6 @@
 # Só ida São Paulo → Florianópolis — avião e ônibus, 21 a 26/12/2026
 
-Coleta: 30/11/2026, 15:43:28 (horário de Brasília) · Avião: Google Voos, voo direto, tarifa econômica básica (sem bagagem despachada). Ônibus: Buser (Tietê/Barra Funda → Rodoviária de Florianópolis). 1 adulto.
+Coleta: 30/11/2026, 16:04:57 (horário de Brasília) · Avião: Google Voos, voo direto, tarifa econômica básica (sem bagagem despachada). Ônibus: Buser (Tietê/Barra Funda → Rodoviária de Florianópolis). 1 adulto.
 
 ## Menor preço por dia
 
@@ -10,7 +10,7 @@ Coleta: 30/11/2026, 15:43:28 (horário de Brasília) · Avião: Google Voos, voo
 | ter 22/12 | R$ 697 (09:15) | R$ 824 (06:40, 11:40, 14:30) | — |
 | qua 23/12 | R$ 697 (09:15) | R$ 864 (17:45) | — |
 | qui 24/12 | R$ 561 (17:55) | R$ 824 (06:40, 11:40) | — |
-| sex 25/12 | R$ 1.435 (22:25) | R$ 1.406 (19:40) | R$ 367,15 (21:00) |
+| sex 25/12 | R$ 1.435 (22:25) | R$ 1.406 (19:40) | falhou |
 | sáb 26/12 | R$ 1.668 (13:40) | R$ 1.608 (06:45, 08:35) | R$ 367,15 (09:20) |
 
 ## Avião — mais baratos no geral
@@ -47,10 +47,9 @@ Coleta: 30/11/2026, 15:43:28 (horário de Brasília) · Avião: Google Voos, voo
 
 | Preço | Data | Saída → chegada | Embarque | Classe | Duração |
 |---|---|---|---|---|---|
-| **R$ 367,15** | sex 25/12 | 21:00 → 08:40 (26/12) | Terminal Rodoviário do Tietê | Semi-leito | 11h40min |
-| **R$ 367,15** | sex 25/12 | 22:15 → 10:10 (26/12) | Terminal Rodoviário do Tietê | Semi-leito | 11h55min |
 | **R$ 367,15** | sáb 26/12 | 09:20 → 22:00 (26/12) | Terminal Rodoviário do Tietê | Semi-leito | 12h40min |
-| **R$ 457,98** | sex 25/12 | 22:30 → 11:40 (26/12) | Terminal Rodoviário Barra Funda | Leito, 1 Escala | 13h10min |
+
+Busca de ônibus falhou em: sex 25/12.
 
 ## Variação desde a coleta anterior
 
@@ -64,7 +63,7 @@ Coleta: 30/11/2026, 15:43:28 (horário de Brasília) · Avião: Google Voos, voo
 | GRU→FLN | sáb 26/12 | R$ 1.668 | = |
 | CGH→FLN | seg 21/12 | R$ 824 | = |
 | CGH→FLN | ter 22/12 | R$ 824 | = |
-| CGH→FLN | qua 23/12 | R$ 864 | ⬆️ R$ 389 |
+| CGH→FLN | qua 23/12 | R$ 864 | = |
 | CGH→FLN | qui 24/12 | R$ 824 | = |
 | CGH→FLN | sex 25/12 | R$ 1.406 | = |
 | CGH→FLN | sáb 26/12 | R$ 1.608 | = |
