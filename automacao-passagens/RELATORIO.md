@@ -1,6 +1,6 @@
 # Só ida São Paulo → Florianópolis — avião e ônibus, 21 a 26/12/2026
 
-Coleta: 01/12/2026, 14:06:23 (horário de Brasília) · Avião: Google Voos, voo direto, tarifa econômica básica (sem bagagem despachada). Ônibus: Buser (Tietê/Barra Funda → Rodoviária de Florianópolis). 1 adulto.
+Coleta: 01/12/2026, 14:27:17 (horário de Brasília) · Avião: Google Voos, voo direto, tarifa econômica básica (sem bagagem despachada). Ônibus: Buser (Tietê/Barra Funda → Rodoviária de Florianópolis). 1 adulto.
 
 ## Menor preço por dia
 
@@ -22,9 +22,9 @@ Coleta: 01/12/2026, 14:06:23 (horário de Brasília) · Avião: Google Voos, voo
 | **R$ 742** | qui 24/12 | 06:35 → 07:55 | GRU→FLN | LATAM |
 | **R$ 742** | qui 24/12 | 09:15 → 10:30 | GRU→FLN | LATAM |
 | **R$ 742** | qui 24/12 | 13:40 → 14:55 | GRU→FLN | LATAM |
+| **R$ 742** | qui 24/12 | 16:40 → 17:55 | GRU→FLN | LATAM |
 | **R$ 742** | qui 24/12 | 22:25 → 23:40 | GRU→FLN | LATAM |
 | **R$ 751** | ter 22/12 | 17:55 → 19:15 | GRU→FLN | LATAM |
-| **R$ 770** | qui 24/12 | 16:40 → 17:55 | GRU→FLN | LATAM |
 | **R$ 799** | qua 23/12 | 06:35 → 07:55 | GRU→FLN | LATAM |
 | **R$ 813** | ter 22/12 | 09:05 → 10:25 | GRU→FLN | Gol |
 
@@ -36,8 +36,8 @@ Coleta: 01/12/2026, 14:06:23 (horário de Brasília) · Avião: Google Voos, voo
 | **R$ 742** | ter 22/12 | 09:15 → 10:30 | GRU→FLN | LATAM |
 | **R$ 742** | qui 24/12 | 09:15 → 10:30 | GRU→FLN | LATAM |
 | **R$ 742** | qui 24/12 | 13:40 → 14:55 | GRU→FLN | LATAM |
+| **R$ 742** | qui 24/12 | 16:40 → 17:55 | GRU→FLN | LATAM |
 | **R$ 751** | ter 22/12 | 17:55 → 19:15 | GRU→FLN | LATAM |
-| **R$ 770** | qui 24/12 | 16:40 → 17:55 | GRU→FLN | LATAM |
 | **R$ 813** | ter 22/12 | 09:05 → 10:25 | GRU→FLN | Gol |
 | **R$ 813** | qua 23/12 | 09:05 → 10:25 | GRU→FLN | Gol |
 | **R$ 813** | qui 24/12 | 16:55 → 18:10 | GRU→FLN | Gol |
@@ -57,7 +57,7 @@ Coleta: 01/12/2026, 14:06:23 (horário de Brasília) · Avião: Google Voos, voo
 | Trecho | Data | Agora | Antes |
 |---|---|---|---|
 | GRU→FLN | seg 21/12 | R$ 974 | = |
-| GRU→FLN | ter 22/12 | R$ 742 | ⬆️ R$ 562 |
+| GRU→FLN | ter 22/12 | R$ 742 | = |
 | GRU→FLN | qua 23/12 | R$ 799 | = |
 | GRU→FLN | qui 24/12 | R$ 583 | = |
 | GRU→FLN | sex 25/12 | R$ 1.436 | = |
