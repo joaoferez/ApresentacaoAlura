@@ -1,13 +1,13 @@
 # Só ida São Paulo → Florianópolis — avião e ônibus, 21 a 26/12/2026
 
-Coleta: 01/12/2026, 12:40:53 (horário de Brasília) · Avião: Google Voos, voo direto, tarifa econômica básica (sem bagagem despachada). Ônibus: Buser (Tietê/Barra Funda → Rodoviária de Florianópolis). 1 adulto.
+Coleta: 01/12/2026, 13:01:51 (horário de Brasília) · Avião: Google Voos, voo direto, tarifa econômica básica (sem bagagem despachada). Ônibus: Buser (Tietê/Barra Funda → Rodoviária de Florianópolis). 1 adulto.
 
 ## Menor preço por dia
 
 | Data | Avião GRU | Avião CGH | Ônibus |
 |---|---|---|---|
-| seg 21/12 | R$ 975 (06:35, 09:05, 13:40, 16:40) | R$ 1.154 (06:40, 07:30, 08:50, 09:35) | — |
-| ter 22/12 | R$ 741 (09:15) | R$ 824 (06:40, 07:30, 11:40, 12:50) | — |
+| seg 21/12 | R$ 975 (06:35, 09:05, 13:40, 16:40) | R$ 1.154 (06:40, 08:50, 09:35, 11:40) | — |
+| ter 22/12 | R$ 561 (17:55) | R$ 824 (06:40, 07:30, 11:40, 12:50) | — |
 | qua 23/12 | R$ 798 (06:35) | R$ 824 (06:40, 07:30, 12:15, 12:50) | — |
 | qui 24/12 | R$ 582 (17:55) | R$ 824 (06:40, 07:30, 08:35, 08:50) | — |
 | sex 25/12 | R$ 1.435 (22:25) | R$ 1.406 (19:40) | R$ 367,15 (21:00) |
@@ -17,13 +17,13 @@ Coleta: 01/12/2026, 12:40:53 (horário de Brasília) · Avião: Google Voos, voo
 
 | Preço | Data | Horário | Aeroporto | Companhia |
 |---|---|---|---|---|
+| **R$ 561** | ter 22/12 | 17:55 → 19:15 | GRU→FLN | LATAM |
 | **R$ 582** | qui 24/12 | 17:55 → 19:15 | GRU→FLN | LATAM |
 | **R$ 741** | ter 22/12 | 09:15 → 10:30 | GRU→FLN | LATAM |
 | **R$ 741** | qui 24/12 | 06:35 → 07:55 | GRU→FLN | LATAM |
 | **R$ 741** | qui 24/12 | 09:15 → 10:30 | GRU→FLN | LATAM |
 | **R$ 741** | qui 24/12 | 13:40 → 14:55 | GRU→FLN | LATAM |
 | **R$ 741** | qui 24/12 | 22:25 → 23:40 | GRU→FLN | LATAM |
-| **R$ 750** | ter 22/12 | 17:55 → 19:15 | GRU→FLN | LATAM |
 | **R$ 769** | qui 24/12 | 16:40 → 17:55 | GRU→FLN | LATAM |
 | **R$ 798** | qua 23/12 | 06:35 → 07:55 | GRU→FLN | LATAM |
 | **R$ 813** | ter 22/12 | 09:05 → 10:25 | GRU→FLN | Gol |
@@ -32,11 +32,11 @@ Coleta: 01/12/2026, 12:40:53 (horário de Brasília) · Avião: Google Voos, voo
 
 | Preço | Data | Horário | Aeroporto | Companhia |
 |---|---|---|---|---|
+| **R$ 561** | ter 22/12 | 17:55 → 19:15 | GRU→FLN | LATAM |
 | **R$ 582** | qui 24/12 | 17:55 → 19:15 | GRU→FLN | LATAM |
 | **R$ 741** | ter 22/12 | 09:15 → 10:30 | GRU→FLN | LATAM |
 | **R$ 741** | qui 24/12 | 09:15 → 10:30 | GRU→FLN | LATAM |
 | **R$ 741** | qui 24/12 | 13:40 → 14:55 | GRU→FLN | LATAM |
-| **R$ 750** | ter 22/12 | 17:55 → 19:15 | GRU→FLN | LATAM |
 | **R$ 769** | qui 24/12 | 16:40 → 17:55 | GRU→FLN | LATAM |
 | **R$ 813** | ter 22/12 | 09:05 → 10:25 | GRU→FLN | Gol |
 | **R$ 813** | qua 23/12 | 09:05 → 10:25 | GRU→FLN | Gol |
@@ -57,9 +57,9 @@ Coleta: 01/12/2026, 12:40:53 (horário de Brasília) · Avião: Google Voos, voo
 | Trecho | Data | Agora | Antes |
 |---|---|---|---|
 | GRU→FLN | seg 21/12 | R$ 975 | = |
-| GRU→FLN | ter 22/12 | R$ 741 | = |
-| GRU→FLN | qua 23/12 | R$ 798 | ⬆️ R$ 741 |
-| GRU→FLN | qui 24/12 | R$ 582 | ⬆️ R$ 561 |
+| GRU→FLN | ter 22/12 | R$ 561 | ⬇️ R$ 741 |
+| GRU→FLN | qua 23/12 | R$ 798 | = |
+| GRU→FLN | qui 24/12 | R$ 582 | = |
 | GRU→FLN | sex 25/12 | R$ 1.435 | = |
 | GRU→FLN | sáb 26/12 | R$ 1.435 | = |
 | CGH→FLN | seg 21/12 | R$ 1.154 | = |
